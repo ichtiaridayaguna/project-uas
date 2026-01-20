@@ -1,0 +1,25 @@
+/* Override warna primary SB Admin */
+.bg-primary {
+    background-color: #1cc88a !important;
+}
+
+/* Override gradient sidebar */
+.bg-gradient-primary {
+    background-color: #1cc88a !important;
+    background-image: linear-gradient(
+        180deg,
+        #1cc88a 10%,
+        #17a673 100%
+    ) !important;
+}
+
+/* Optional: hover nav-item */
+.sidebar-dark .nav-item .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.form-control:focus {
+    border-color: #1cc88a;
+    box-shadow: 0 0 0 0.2rem rgba(28, 200, 138, 0.25);
+}
+
